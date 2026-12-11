@@ -2,7 +2,11 @@
 
 ### Moved to https://github.com/rwahyudi/gib
 
+
+
 ![ib record workflow](docs/assets/record.gif)
+
+### Moved to https://github.com/rwahyudi/gib
 
 `ib` is a small command-line client for day-to-day Infoblox DNS work.
 
